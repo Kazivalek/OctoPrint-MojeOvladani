@@ -2,7 +2,7 @@ from setuptools import setup
 
 setup(
     name="OctoPrint-MojeOvladani",
-    version="1.8.0",
+    version="1.8.1",
     description="Touch-friendly control panel for OctoPrint (15 languages)",
     url="https://github.com/Kazivalek/OctoPrint-MojeOvladani",
     author="Kazivalek",

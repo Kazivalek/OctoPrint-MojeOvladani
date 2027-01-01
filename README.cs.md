@@ -11,7 +11,7 @@ Plugin přidá na záložku **Control** přehledný panel s velkými tlačítky.
 ## Co umí
 
 ### Hlavní panel
-- **Tryska a podložka** – aktuální teplota, nastavení po 1 / 5 / 10 °C a vypnutí. Barva ukazuje stav: zelená = dosaženo, oranžová = hřeje, červená = vypnuto.
+- **Tryska a podložka** – aktuální teplota, nastavení po 1 / 5 / 10 °C a vypnutí. Barva ukazuje stav: zelená = dosaženo, oranžová = hřeje nebo chladne, červená = vypnuto. Při ohřevu i chlazení se tlačítko plní zelenou zleva doprava podle toho, jak se teplota blíží cíli.
 - **Chlazení** – násobič ventilátoru 0–200 %, který přepočítá každý `M106` z G-codu. Minimum je 15 %, aby se ventilátor vždy roztočil.
 - **Průtok a rychlost** – `M221` a `M220`.
 - **Z-offset** – babystep po 0,01 / 0,02 / 0,05 mm a uložení.

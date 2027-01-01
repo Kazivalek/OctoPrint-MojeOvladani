@@ -11,7 +11,7 @@ This plugin adds a clear panel with big buttons to the **Control** tab. It is ma
 ## Features
 
 ### Main panel
-- **Nozzle and bed** – current temperature, set in steps of 1 / 5 / 10 °C, turn off. The colour shows the state: green = reached, orange = heating, red = off.
+- **Nozzle and bed** – current temperature, set in steps of 1 / 5 / 10 °C, turn off. The colour shows the state: green = reached, orange = heating or cooling, red = off. While heating or cooling, the button fills with green from left to right as the temperature moves towards the target.
 - **Cooling** – fan multiplier 0–200 % that rescales every `M106` from the G-code. The minimum is 15 % so the fan always spins up.
 - **Flow and speed** – `M221` and `M220`.
 - **Z offset** – babystep in 0.01 / 0.02 / 0.05 mm steps, and save.

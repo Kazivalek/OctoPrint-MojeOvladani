@@ -527,6 +527,14 @@ $(function () {
                 if (!h.cil || h.cil <= 0) off.addClass("mo-red");                  // vypnuto: cervene Vypnuto
                 else if (h.akt !== null && Math.abs(h.akt - h.cil) <= TOLERANCE) set.addClass("mo-green");
                 else set.addClass("mo-orange");
+                // ukazatel: tlacitko se plni zelenou podle postupu k cili (ohrev i chlazeni)
+                var pruh = "";
+                if (h.cil > 0 && set.hasClass("mo-orange") && h.akt !== null && h.start !== null && h.start !== undefined
+                    && Math.abs(h.cil - h.start) > 0.5) {
+                    var p = omez((h.akt - h.start) / (h.cil - h.start), 0, 1) * 100;
+                    pruh = "linear-gradient(to right, #27ae60 " + p.toFixed(1) + "%, #e67e22 " + p.toFixed(1) + "%)";
+                }
+                set.css("background", pruh);
                 $(".mo-" + klic).prop("disabled", !on);
                 off.prop("disabled", tisk || !on);
             });
@@ -595,6 +603,9 @@ $(function () {
             var r = RADKY[klic], h = H[klic], volno = Date.now() - h.sahnuto > NECHAT_MS;
             h.akt = (akt === undefined || akt === null) ? null : akt;
             var c = cil || 0;
+            // vychozi teplota pro ukazatel: pri zmene cile (nebo prvnim nacteni) aktualni teplota
+            if (c > 0 && (c !== h.cil || h.start === undefined || h.start === null)) h.start = h.akt;
+            if (c <= 0) h.start = null;
             if (volno && c > 0 && c !== h.cil) h.val = omez(Math.round(c), r.min, r.max);
             if (volno && c <= 0 && h.cil > 0) h.val = r.vychozi;
             h.cil = c;

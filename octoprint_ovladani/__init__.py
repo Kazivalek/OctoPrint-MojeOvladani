@@ -261,7 +261,7 @@ class MojeOvladaniPlugin(octoprint.plugin.AssetPlugin,
 
 __plugin_name__ = "Moje ovládání (My Controls)"
 __plugin_description__ = "Touch-friendly control panel on the Control tab: temperatures, flow, speed, fan multiplier, babystep, filament, E-steps and PID wizards, Linear Advance, hotend fan (M712), power, auto-connect. 15 languages."
-__plugin_version__ = "1.8.0"
+__plugin_version__ = "1.8.1"
 __plugin_url__ = "https://github.com/Kazivalek/OctoPrint-MojeOvladani"
 __plugin_author__ = "Kazivalek"
 __plugin_license__ = "AGPLv3"
